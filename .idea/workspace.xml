@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="89f2bf67-d942-4b78-9fbf-d37b793a6560" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/webcam-objects.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/detecciones.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/BoxF1_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/BoxPR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/BoxP_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/BoxR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/args.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/confusion_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/confusion_matrix_normalized.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/results.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/results.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/weights/best.onnx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/weights/best.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train/weights/last.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/BoxF1_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/BoxPR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/BoxP_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/BoxR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/confusion_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train2/confusion_matrix_normalized.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/BoxF1_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/BoxPR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/BoxP_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/BoxR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/args.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/confusion_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/confusion_matrix_normalized.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/results.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/results.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/weights/best.onnx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/weights/best.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train3/weights/last.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/BoxF1_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/BoxPR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/BoxP_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/BoxR_curve.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/confusion_matrix.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/runs/detect/train32/confusion_matrix_normalized.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yolo11n-pose.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yolo11n-seg.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yolo11n.pt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yolov8n.pt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8
+}]]></component>
+  <component name="ProjectId" id="32hgMgO8Au4es2EhVgPnGtMHoEZ" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "main"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-495700d161d3-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.22562.220" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="89f2bf67-d942-4b78-9fbf-d37b793a6560" name="Changes" comment="" />
+      <created>1757878171637</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757878171637</updated>
+    </task>
+    <servers />
+  </component>
+</project>
