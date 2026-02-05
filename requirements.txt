@@ -33,7 +33,7 @@ packaging==25.0
 pillow==11.3.0
 polars==1.33.1
 propcache==0.3.2
-protobuf==6.32.1
+protobuf==6.33.5
 psutil==7.0.0
 pyparsing==3.2.4
 python-dateutil==2.9.0.post0
